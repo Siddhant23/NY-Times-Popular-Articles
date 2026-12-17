@@ -1,7 +1,7 @@
 # gradle/libs.versions.toml
 [versions]
 androidGradlePlugin = "9.5.3"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 ksp = "2.3.15"
 hilt = "2.61"
 androidxHilt = "1.4.0"
